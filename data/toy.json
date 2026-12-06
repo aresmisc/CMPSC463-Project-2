@@ -1,0 +1,27 @@
+{
+  "description": "Small graph for manual verification. U is an isolated clinic.",
+  "services": ["Primary care"],
+  "plans": ["Community Plan"],
+  "nodes": [
+    {"id": "H", "name": "Home", "x": 70, "y": 180},
+    {"id": "J", "name": "Junction", "x": 220, "y": 80},
+    {"id": "A", "name": "Clinic A", "x": 220, "y": 280},
+    {"id": "B", "name": "Clinic B", "x": 400, "y": 180},
+    {"id": "C", "name": "Clinic C", "x": 580, "y": 180},
+    {"id": "U", "name": "Clinic U", "x": 760, "y": 320}
+  ],
+  "roads": [
+    {"from": "H", "to": "A", "miles": 2},
+    {"from": "H", "to": "J", "miles": 1},
+    {"from": "J", "to": "B", "miles": 4},
+    {"from": "A", "to": "B", "miles": 5},
+    {"from": "B", "to": "C", "miles": 3},
+    {"from": "J", "to": "C", "miles": 9}
+  ],
+  "clinics": [
+    {"id": "A", "name": "Clinic A", "node": "A", "prices": {"Primary care": {"Community Plan": 8000}}},
+    {"id": "B", "name": "Clinic B", "node": "B", "prices": {"Primary care": {"Community Plan": 4000}}},
+    {"id": "C", "name": "Clinic C", "node": "C", "prices": {"Primary care": {"Community Plan": 2500}}},
+    {"id": "U", "name": "Clinic U", "node": "U", "prices": {"Primary care": {"Community Plan": 1000}}}
+  ]
+}

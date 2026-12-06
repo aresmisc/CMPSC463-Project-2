@@ -1,0 +1,42 @@
+test_invalid_edge_weights (test_routing.RoutingTests.test_invalid_edge_weights) ... ok
+test_manual_distances (test_routing.RoutingTests.test_manual_distances) ... ok
+test_manual_route (test_routing.RoutingTests.test_manual_route) ... ok
+test_manual_settlement_order (test_routing.RoutingTests.test_manual_settlement_order) ... ok
+test_origin_is_destination (test_routing.RoutingTests.test_origin_is_destination) ... ok
+test_random_graphs_against_independent_oracle (test_routing.RoutingTests.test_random_graphs_against_independent_oracle) ... ok
+test_stale_heap_entry (test_routing.RoutingTests.test_stale_heap_entry) ... ok
+test_unknown_endpoint (test_routing.RoutingTests.test_unknown_endpoint) ... ok
+test_unknown_start (test_routing.RoutingTests.test_unknown_start) ... ok
+test_unreachable_route (test_routing.RoutingTests.test_unreachable_route) ... ok
+test_zero_weight_cycle (test_routing.RoutingTests.test_zero_weight_cycle) ... ok
+test_budget_includes_equal_price (test_selection.SelectionTests.test_budget_includes_equal_price) ... ok
+test_budget_validation (test_selection.SelectionTests.test_budget_validation) ... ok
+test_default_recommendation (test_selection.SelectionTests.test_default_recommendation) ... ok
+test_dental_service (test_selection.SelectionTests.test_dental_service) ... ok
+test_disconnected_component_has_own_solution (test_selection.SelectionTests.test_disconnected_component_has_own_solution) ... ok
+test_high_budget_selects_nearest (test_selection.SelectionTests.test_high_budget_selects_nearest) ... ok
+test_insurance_mismatch (test_selection.SelectionTests.test_insurance_mismatch) ... ok
+test_invalid_data_file (test_selection.SelectionTests.test_invalid_data_file) ... ok
+test_lower_budget_changes_recommendation (test_selection.SelectionTests.test_lower_budget_changes_recommendation) ... ok
+test_no_match (test_selection.SelectionTests.test_no_match) ... ok
+test_self_pay (test_selection.SelectionTests.test_self_pay) ... ok
+test_service_mismatch (test_selection.SelectionTests.test_service_mismatch) ... ok
+test_start_at_clinic (test_selection.SelectionTests.test_start_at_clinic) ... ok
+test_tie_uses_lower_cost_then_id (test_selection.SelectionTests.test_tie_uses_lower_cost_then_id) ... ok
+test_unknown_preferences (test_selection.SelectionTests.test_unknown_preferences) ... ok
+test_unreachable_cheap_clinic_excluded (test_selection.SelectionTests.test_unreachable_cheap_clinic_excluded) ... ok
+test_vaccination (test_selection.SelectionTests.test_vaccination) ... ok
+test_zero_budget_and_free_service (test_selection.SelectionTests.test_zero_budget_and_free_service) ... ok
+test_forged_location (test_web.WebTests.test_forged_location) ... ok
+test_home_page_runs_real_default_search (test_web.WebTests.test_home_page_runs_real_default_search) ... ok
+test_html_input_is_escaped (test_web.WebTests.test_html_input_is_escaped) ... ok
+test_invalid_budget (test_web.WebTests.test_invalid_budget) ... ok
+test_missing_fields (test_web.WebTests.test_missing_fields) ... ok
+test_no_match_view (test_web.WebTests.test_no_match_view) ... ok
+test_post_recalculates (test_web.WebTests.test_post_recalculates) ... ok
+test_stylesheet_loads (test_web.WebTests.test_stylesheet_loads) ... ok
+
+----------------------------------------------------------------------
+Ran 37 tests in 0.130s
+
+OK

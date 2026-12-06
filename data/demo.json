@@ -1,0 +1,59 @@
+{
+  "description": "Fictional clinics, prices, plans and roads for a classroom demonstration. Prices are estimated out-of-pocket appointment costs in cents. All roads are two-way; drawing coordinates do not determine road lengths.",
+  "services": ["Primary care", "Dental care", "Vaccination"],
+  "plans": ["Community Plan", "Standard Plan", "Self-pay"],
+  "nodes": [
+    {"id": "H", "name": "Home", "x": 65, "y": 205},
+    {"id": "J", "name": "Oak Junction", "x": 200, "y": 100},
+    {"id": "K", "name": "Pine Junction", "x": 200, "y": 305},
+    {"id": "A", "name": "Northside Clinic", "x": 350, "y": 65},
+    {"id": "L", "name": "Park Junction", "x": 350, "y": 270},
+    {"id": "B", "name": "Riverside Clinic", "x": 495, "y": 150},
+    {"id": "M", "name": "River Junction", "x": 495, "y": 335},
+    {"id": "C", "name": "Community Clinic", "x": 645, "y": 335},
+    {"id": "N", "name": "East Junction", "x": 685, "y": 250},
+    {"id": "D", "name": "Eastside Dental", "x": 760, "y": 150},
+    {"id": "R", "name": "Hill Junction", "x": 805, "y": 370},
+    {"id": "E", "name": "Hilltop Clinic", "x": 805, "y": 450}
+  ],
+  "roads": [
+    {"from": "H", "to": "J", "miles": 1},
+    {"from": "J", "to": "A", "miles": 1},
+    {"from": "H", "to": "K", "miles": 2},
+    {"from": "J", "to": "K", "miles": 2},
+    {"from": "K", "to": "L", "miles": 1},
+    {"from": "L", "to": "B", "miles": 2},
+    {"from": "A", "to": "B", "miles": 4},
+    {"from": "J", "to": "L", "miles": 3},
+    {"from": "L", "to": "M", "miles": 2},
+    {"from": "B", "to": "M", "miles": 1},
+    {"from": "M", "to": "C", "miles": 3},
+    {"from": "B", "to": "C", "miles": 4},
+    {"from": "M", "to": "N", "miles": 1},
+    {"from": "N", "to": "D", "miles": 1},
+    {"from": "C", "to": "D", "miles": 2},
+    {"from": "K", "to": "N", "miles": 6},
+    {"from": "R", "to": "E", "miles": 2}
+  ],
+  "clinics": [
+    {"id": "A", "name": "Northside Clinic", "node": "A", "prices": {
+      "Primary care": {"Community Plan": 8000, "Standard Plan": 6000, "Self-pay": 12000},
+      "Vaccination": {"Community Plan": 2000, "Standard Plan": 1500, "Self-pay": 3500}
+    }},
+    {"id": "B", "name": "Riverside Clinic", "node": "B", "prices": {
+      "Primary care": {"Community Plan": 4000, "Standard Plan": 3500, "Self-pay": 7000},
+      "Vaccination": {"Community Plan": 2500, "Standard Plan": 2000, "Self-pay": 4000}
+    }},
+    {"id": "C", "name": "Community Clinic", "node": "C", "prices": {
+      "Primary care": {"Community Plan": 2500, "Self-pay": 5000},
+      "Dental care": {"Community Plan": 6000, "Self-pay": 9000},
+      "Vaccination": {"Community Plan": 1500, "Self-pay": 2500}
+    }},
+    {"id": "D", "name": "Eastside Dental", "node": "D", "prices": {
+      "Dental care": {"Community Plan": 3000, "Standard Plan": 2500, "Self-pay": 6000}
+    }},
+    {"id": "E", "name": "Hilltop Clinic", "node": "E", "prices": {
+      "Primary care": {"Community Plan": 1000, "Standard Plan": 1000, "Self-pay": 2000}
+    }}
+  ]
+}

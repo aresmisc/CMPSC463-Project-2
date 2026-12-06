@@ -1,0 +1,13 @@
+scenario,origin,service,plan,budget_dollars,clinic,distance_miles,appointment_cents,route,eligible_count
+Default search,H,Primary care,Community Plan,50,B,5,4000,H -> K -> L -> B,2
+Lower budget,H,Primary care,Community Plan,30,C,8,2500,H -> K -> L -> M -> C,1
+No affordable reachable clinic,H,Primary care,Community Plan,15,None,,,,0
+Exact budget boundary,H,Primary care,Community Plan,40,B,5,4000,H -> K -> L -> B,2
+One cent below boundary,H,Primary care,Community Plan,39.99,C,8,2500,H -> K -> L -> M -> C,1
+Higher budget,H,Primary care,Community Plan,80,A,2,8000,H -> J -> A,3
+Different insurance,H,Primary care,Standard Plan,50,B,5,3500,H -> K -> L -> B,1
+Self-pay,H,Primary care,Self-pay,50,C,8,5000,H -> K -> L -> M -> C,1
+Dental service,H,Dental care,Community Plan,50,D,7,3000,H -> K -> L -> M -> N -> D,1
+Vaccination,H,Vaccination,Community Plan,20,A,2,2000,H -> J -> A,2
+Other road component,R,Primary care,Community Plan,10,E,2,1000,R -> E,1
+Already at a clinic,B,Primary care,Community Plan,50,B,0,4000,B,2

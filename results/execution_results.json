@@ -1,0 +1,251 @@
+{
+  "generated_at_utc": "2026-12-06T06:09:33.561325+00:00",
+  "python": "3.12.16",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "benchmark_repetitions": 7,
+  "benchmark_seed": 463,
+  "timing_scope": "Shortest-path computation including graph validation; excludes graph generation, clinic selection, HTTP, and drawing.",
+  "scenarios": [
+    {
+      "scenario": "Default search",
+      "origin": "H",
+      "service": "Primary care",
+      "plan": "Community Plan",
+      "budget_dollars": "50",
+      "clinic": "B",
+      "distance_miles": 5,
+      "appointment_cents": 4000,
+      "route": "H -> K -> L -> B",
+      "eligible_count": 2
+    },
+    {
+      "scenario": "Lower budget",
+      "origin": "H",
+      "service": "Primary care",
+      "plan": "Community Plan",
+      "budget_dollars": "30",
+      "clinic": "C",
+      "distance_miles": 8,
+      "appointment_cents": 2500,
+      "route": "H -> K -> L -> M -> C",
+      "eligible_count": 1
+    },
+    {
+      "scenario": "No affordable reachable clinic",
+      "origin": "H",
+      "service": "Primary care",
+      "plan": "Community Plan",
+      "budget_dollars": "15",
+      "clinic": "None",
+      "distance_miles": null,
+      "appointment_cents": null,
+      "route": "",
+      "eligible_count": 0
+    },
+    {
+      "scenario": "Exact budget boundary",
+      "origin": "H",
+      "service": "Primary care",
+      "plan": "Community Plan",
+      "budget_dollars": "40",
+      "clinic": "B",
+      "distance_miles": 5,
+      "appointment_cents": 4000,
+      "route": "H -> K -> L -> B",
+      "eligible_count": 2
+    },
+    {
+      "scenario": "One cent below boundary",
+      "origin": "H",
+      "service": "Primary care",
+      "plan": "Community Plan",
+      "budget_dollars": "39.99",
+      "clinic": "C",
+      "distance_miles": 8,
+      "appointment_cents": 2500,
+      "route": "H -> K -> L -> M -> C",
+      "eligible_count": 1
+    },
+    {
+      "scenario": "Higher budget",
+      "origin": "H",
+      "service": "Primary care",
+      "plan": "Community Plan",
+      "budget_dollars": "80",
+      "clinic": "A",
+      "distance_miles": 2,
+      "appointment_cents": 8000,
+      "route": "H -> J -> A",
+      "eligible_count": 3
+    },
+    {
+      "scenario": "Different insurance",
+      "origin": "H",
+      "service": "Primary care",
+      "plan": "Standard Plan",
+      "budget_dollars": "50",
+      "clinic": "B",
+      "distance_miles": 5,
+      "appointment_cents": 3500,
+      "route": "H -> K -> L -> B",
+      "eligible_count": 1
+    },
+    {
+      "scenario": "Self-pay",
+      "origin": "H",
+      "service": "Primary care",
+      "plan": "Self-pay",
+      "budget_dollars": "50",
+      "clinic": "C",
+      "distance_miles": 8,
+      "appointment_cents": 5000,
+      "route": "H -> K -> L -> M -> C",
+      "eligible_count": 1
+    },
+    {
+      "scenario": "Dental service",
+      "origin": "H",
+      "service": "Dental care",
+      "plan": "Community Plan",
+      "budget_dollars": "50",
+      "clinic": "D",
+      "distance_miles": 7,
+      "appointment_cents": 3000,
+      "route": "H -> K -> L -> M -> N -> D",
+      "eligible_count": 1
+    },
+    {
+      "scenario": "Vaccination",
+      "origin": "H",
+      "service": "Vaccination",
+      "plan": "Community Plan",
+      "budget_dollars": "20",
+      "clinic": "A",
+      "distance_miles": 2,
+      "appointment_cents": 2000,
+      "route": "H -> J -> A",
+      "eligible_count": 2
+    },
+    {
+      "scenario": "Other road component",
+      "origin": "R",
+      "service": "Primary care",
+      "plan": "Community Plan",
+      "budget_dollars": "10",
+      "clinic": "E",
+      "distance_miles": 2,
+      "appointment_cents": 1000,
+      "route": "R -> E",
+      "eligible_count": 1
+    },
+    {
+      "scenario": "Already at a clinic",
+      "origin": "B",
+      "service": "Primary care",
+      "plan": "Community Plan",
+      "budget_dollars": "50",
+      "clinic": "B",
+      "distance_miles": 0,
+      "appointment_cents": 4000,
+      "route": "B",
+      "eligible_count": 2
+    }
+  ],
+  "benchmarks": [
+    {
+      "vertices": 50,
+      "roads": 150,
+      "heap_median_ms": 0.073591,
+      "scan_median_ms": 0.187413,
+      "scan_over_heap": 2.55,
+      "distance_results_match": true
+    },
+    {
+      "vertices": 100,
+      "roads": 300,
+      "heap_median_ms": 0.146691,
+      "scan_median_ms": 0.567086,
+      "scan_over_heap": 3.87,
+      "distance_results_match": true
+    },
+    {
+      "vertices": 250,
+      "roads": 750,
+      "heap_median_ms": 0.482728,
+      "scan_median_ms": 2.962337,
+      "scan_over_heap": 6.14,
+      "distance_results_match": true
+    },
+    {
+      "vertices": 500,
+      "roads": 1500,
+      "heap_median_ms": 1.10098,
+      "scan_median_ms": 10.208755,
+      "scan_over_heap": 9.27,
+      "distance_results_match": true
+    },
+    {
+      "vertices": 1000,
+      "roads": 3000,
+      "heap_median_ms": 2.079405,
+      "scan_median_ms": 37.329943,
+      "scan_over_heap": 17.95,
+      "distance_results_match": true
+    },
+    {
+      "vertices": 2000,
+      "roads": 6000,
+      "heap_median_ms": 4.993921,
+      "scan_median_ms": 143.585499,
+      "scan_over_heap": 28.75,
+      "distance_results_match": true
+    }
+  ],
+  "toy_trace": [
+    {
+      "settled": "H",
+      "H": 0,
+      "J": 1,
+      "A": 2,
+      "B": "inf",
+      "C": "inf",
+      "U": "inf"
+    },
+    {
+      "settled": "J",
+      "H": 0,
+      "J": 1,
+      "A": 2,
+      "B": 5,
+      "C": 10,
+      "U": "inf"
+    },
+    {
+      "settled": "A",
+      "H": 0,
+      "J": 1,
+      "A": 2,
+      "B": 5,
+      "C": 10,
+      "U": "inf"
+    },
+    {
+      "settled": "B",
+      "H": 0,
+      "J": 1,
+      "A": 2,
+      "B": 5,
+      "C": 8,
+      "U": "inf"
+    },
+    {
+      "settled": "C",
+      "H": 0,
+      "J": 1,
+      "A": 2,
+      "B": 5,
+      "C": 8,
+      "U": "inf"
+    }
+  ]
+}

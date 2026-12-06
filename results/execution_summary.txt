@@ -1,0 +1,30 @@
+CAREROUTE EXECUTION RESULTS
+
+SCENARIOS
+Default search: clinic=B, miles=5, route=H -> K -> L -> B
+Lower budget: clinic=C, miles=8, route=H -> K -> L -> M -> C
+No affordable reachable clinic: clinic=None, miles=None, route=None
+Exact budget boundary: clinic=B, miles=5, route=H -> K -> L -> B
+One cent below boundary: clinic=C, miles=8, route=H -> K -> L -> M -> C
+Higher budget: clinic=A, miles=2, route=H -> J -> A
+Different insurance: clinic=B, miles=5, route=H -> K -> L -> B
+Self-pay: clinic=C, miles=8, route=H -> K -> L -> M -> C
+Dental service: clinic=D, miles=7, route=H -> K -> L -> M -> N -> D
+Vaccination: clinic=A, miles=2, route=H -> J -> A
+Other road component: clinic=E, miles=2, route=R -> E
+Already at a clinic: clinic=B, miles=0, route=B
+
+TOY TRACE (after relaxing each settled node)
+{'settled': 'H', 'H': 0, 'J': 1, 'A': 2, 'B': 'inf', 'C': 'inf', 'U': 'inf'}
+{'settled': 'J', 'H': 0, 'J': 1, 'A': 2, 'B': 5, 'C': 10, 'U': 'inf'}
+{'settled': 'A', 'H': 0, 'J': 1, 'A': 2, 'B': 5, 'C': 10, 'U': 'inf'}
+{'settled': 'B', 'H': 0, 'J': 1, 'A': 2, 'B': 5, 'C': 8, 'U': 'inf'}
+{'settled': 'C', 'H': 0, 'J': 1, 'A': 2, 'B': 5, 'C': 8, 'U': 'inf'}
+
+BENCHMARKS (median of 7 runs, milliseconds)
+V=50, E=150: heap=0.0736, scan=0.1874, speed ratio=2.55x
+V=100, E=300: heap=0.1467, scan=0.5671, speed ratio=3.87x
+V=250, E=750: heap=0.4827, scan=2.9623, speed ratio=6.14x
+V=500, E=1500: heap=1.1010, scan=10.2088, speed ratio=9.27x
+V=1000, E=3000: heap=2.0794, scan=37.3299, speed ratio=17.95x
+V=2000, E=6000: heap=4.9939, scan=143.5855, speed ratio=28.75x
